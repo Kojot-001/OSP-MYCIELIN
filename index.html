@@ -1,1 +1,178 @@
 
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSP Mycielin</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#10151f;
+color:#f3f5f8;
+font-family:Arial,sans-serif;
+}
+header{
+background:#1b2533;
+padding:45px 15px;
+text-align:center;
+border-bottom:3px solid #d73535;
+}
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#fff;
+}
+.logo span{color:#e64b4b}
+header p{color:#bdc6d2}
+nav{
+display:flex;
+justify-content:center;
+gap:22px;
+flex-wrap:wrap;
+padding:17px;
+background:#151e2b;
+}
+nav a{color:white;text-decoration:none}
+main{max-width:850px;margin:auto;padding:18px}
+section{
+background:#1b2533;
+padding:25px;
+border-radius:15px;
+margin:20px 0;
+border:1px solid #344153;
+}
+h2{color:#ef6262;margin-top:0}
+p{line-height:1.7;color:#d0d7e1}
+strong{color:white}
+.account{
+background:#111a27;
+padding:15px;
+border-radius:10px;
+overflow-wrap:anywhere;
+font-weight:bold;
+letter-spacing:1px;
+}
+button{
+background:#d73535;
+color:white;
+border:0;
+padding:12px 18px;
+border-radius:8px;
+font-weight:bold;
+margin-top:12px;
+}
+a{color:#79d9b2}
+footer{
+text-align:center;
+padding:25px;
+color:#8995a5;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🚒 OSP <span>MYCIELIN</span></div>
+<p>Ochotnicza Straż Pożarna w Mycielinie</p>
+<p>Gotowi, by nieść pomoc</p>
+</header>
+
+<nav>
+<a href="#jednostka">O jednostce</a>
+<a href="#zarzad">Kontakt</a>
+<a href="#konto">Wsparcie</a>
+</nav>
+
+<main>
+
+<section id="jednostka">
+<h2>O naszej jednostce</h2>
+<p>
+Witamy na stronie Ochotniczej Straży Pożarnej
+w Mycielinie. Jesteśmy jednostką Ochotniczej
+Straży Pożarnej działającą na rzecz bezpieczeństwa
+mieszkańców.
+</p>
+<p>
+Naszym zadaniem jest niesienie pomocy,
+udział w działaniach ratowniczo-gaśniczych
+oraz działalność społeczna.
+</p>
+</section>
+
+<section>
+<h2>Dane jednostki</h2>
+<p>
+<strong>Ochotnicza Straż Pożarna w Mycielinie</strong><br>
+Mycielin 34A<br>
+67-312 Niegosławice
+</p>
+<p>
+<strong>NIP:</strong> 924-17-11-196<br>
+<strong>REGON:</strong> 971283492<br>
+<strong>KRS:</strong> 0000045137
+</p>
+</section>
+
+<section id="zarzad">
+<h2>Kontakt</h2>
+<p>
+<strong>Prezes: Patryk Bezrąk</strong><br>
+Telefon: <a href="tel:+48536555924">536 555 924</a>
+</p>
+<p>
+E-mail:
+<a href="mailto:ospmycielin34@gmail.com">
+ospmycielin34@gmail.com
+</a>
+</p>
+</section>
+
+<section id="konto">
+<h2>Wesprzyj naszą jednostkę</h2>
+<p>
+Każde wsparcie pomaga nam rozwijać jednostkę,
+doposażać strażaków i poprawiać bezpieczeństwo
+mieszkańców.
+</p>
+<p><strong>Bank Spółdzielczy Żagań</strong></p>
+<div class="account" id="numer">
+97 9657 0007 0010 0153 1635 0001
+</div>
+<button onclick="kopiuj()">Kopiuj numer konta</button>
+<p id="status"></p>
+</section>
+
+<section>
+<h2>Informacje dodatkowe</h2>
+<p>
+<strong>NIP Gminy Niegosławice:</strong>
+9241001543
+</p>
+</section>
+
+</main>
+
+<footer>
+Ochotnicza Straż Pożarna w Mycielinie<br>
+© 2026 Wszystkie prawa zastrzeżone
+</footer>
+
+<script>
+function kopiuj(){
+const numer="97965700070010015316350001";
+navigator.clipboard.writeText(numer).then(()=>{
+document.getElementById("status").textContent=
+"Numer konta skopiowany.";
+}).catch(()=>{
+document.getElementById("status").textContent=
+"Nie udało się skopiować numeru.";
+});
+}
+</script>
+
+</body>
+</html>
+
